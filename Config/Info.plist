@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocationUsageDescription</key>
+	<string>macOS only reveals your Wi-Fi network name and router ID to apps with Location access. WiFi Pulse never stores or sends your location.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>macOS only reveals your Wi-Fi network name and router ID to apps with Location access. WiFi Pulse never stores or sends your location.</string>
+</dict>
+</plist>

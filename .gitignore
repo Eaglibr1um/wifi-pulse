@@ -1,0 +1,11 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Full-size screenshot masters (WebP copies are committed)
+Design/Screenshots/png/
+
+# Local tooling
+.claude/
